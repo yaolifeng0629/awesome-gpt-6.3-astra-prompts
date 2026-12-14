@@ -896,7 +896,8 @@
             ]
           }
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 2,
@@ -946,7 +947,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 4,
@@ -971,7 +973,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "images-3d"
     },
     {
       "case_id": 5,
@@ -996,7 +999,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 6,
@@ -1021,7 +1025,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 7,
@@ -1046,7 +1051,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 8,
@@ -1071,7 +1077,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "music-creation"
     },
     {
       "case_id": 9,
@@ -1096,7 +1103,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 10,
@@ -1121,7 +1129,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 11,
@@ -1146,7 +1155,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "images-3d"
     },
     {
       "case_id": 12,
@@ -1177,7 +1187,8 @@
           "text": "@shipwithjay Here's the prompt (make sure persistance mode is on):\n\"Build me a granturismo like game, incredible graphics, use blender for all the assets. Your task is not just to reproduce the current state of the art, but to surpass it.\"\n\nThat's it lol",
           "media": []
         }
-      ]
+      ],
+      "category_id": "games-simulation"
     },
     {
       "case_id": 13,
@@ -1208,7 +1219,8 @@
           "text": "It's absolutely UNBELIEVABLE what you can generate with this model, and how quickly you can do it while using so little of your usage quota. The prompt was pretty simple:\n\nBuild a photorealistic, AAA-quality third-person dark fantasy RPG in Three.js, inspired by Elden Ring. Feature a colossal ruined Gothic cathedral, monumental weathered statues, flooded courtyards with realistic water reflections, intricate stone architecture, overgrown vegetation, volumetric fog, cinematic lighting, and a fully animated armored knight with a flowing cape. Prioritize environmental detail, immersive exploration, atmospheric depth, and exceptional visual fidelity. Make everything fully procedural, without external assets.",
           "media": []
         }
-      ]
+      ],
+      "category_id": "games-simulation"
     },
     {
       "case_id": 14,
@@ -1233,7 +1245,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "games-simulation"
     },
     {
       "case_id": 15,
@@ -1258,7 +1271,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "design-development"
     },
     {
       "case_id": 16,
@@ -1283,7 +1297,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "audio-video-analysis"
     },
     {
       "case_id": 17,
@@ -1308,7 +1323,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "music-creation"
     },
     {
       "case_id": 18,
@@ -1364,7 +1380,8 @@
           "text": "Prompt:\n\n```\nYou are GPT-6.3 Astra. It’s time to say hello to the world.\n\nPush the boundaries of what’s possible and create a cinematic introduction of yourself in one continuous, unbroken shot. Leave viewers awestruck by what you can help them achieve, inspired by what the future holds, empowered to dream bigger than ever before, and energized to start today.\n\nDo not use ImageGen, skills, or past chats. No on-screen text except “GPT-6.3 Astra” in the final frame.\n\nYou have complete creative freedom and can use multiple agents. Surprise me.\n```",
           "media": []
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 20,
@@ -1420,7 +1437,8 @@
           "text": "\"do a Jimi Hendrix Little Wing educational video from a live show of his, educating a pro guitarist on how to play the song note by note how he plays it, we want both elegant annotations on the video of him playing it and synced with a fretboard/tab\"",
           "media": []
         }
-      ]
+      ],
+      "category_id": "audio-video-analysis"
     },
     {
       "case_id": 22,
@@ -1451,7 +1469,8 @@
           "text": "この動画作るのにplusの週制限3%しか使ってないという燃費の良さ！\n\nプロンプトは\nスト6の対戦動画貼って、\n「これをスポーツの解説動画みたいに動画編集して。\nボイスはgemini 3.8 flash ttsで作って。\nAPIキーはこれ使って。」\nだけで５分もかからず出してきた…\n\nGPT-6.3 Astra medium",
           "media": []
         }
-      ]
+      ],
+      "category_id": "audio-video-analysis"
     },
     {
       "case_id": 23,
@@ -1482,7 +1501,8 @@
           "text": "@mylifenthestack Nope just used a one liner prompt: Now create a promo video 1 minute long of Gpt 6.3 Astra",
           "media": []
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 24,
@@ -1507,7 +1527,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "images-3d"
     },
     {
       "case_id": 25,
@@ -1532,7 +1553,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 26,
@@ -1563,7 +1585,8 @@
           "text": "Here is the initial prompt:\n\nI want a 1:1 simulation of the Paris Métro, playable in the browser. All 16 lines, the real tracks and stations, and the right trains for each line. Connect it to live traffic data. Give me a nice map and a HUD so I can follow traffic in real time, pick any train and hop on as a passenger or drive it myself.\n\nIt has to look really, really good. Photorealistic trains inside and out, stations and tunnels, with proper materials, textures and dynamic lighting.\n\nAnd it should sound like the Métro, too. I want to hear the doors close, the motors wind up, the wheels on the rails and the brakes as we pull into a station.",
           "media": []
         }
-      ]
+      ],
+      "category_id": "games-simulation"
     },
     {
       "case_id": 27,
@@ -4583,7 +4606,8 @@
             ]
           }
         }
-      ]
+      ],
+      "category_id": "images-3d"
     },
     {
       "case_id": 37,
@@ -4608,7 +4632,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "images-3d"
     },
     {
       "case_id": 38,
@@ -7398,7 +7423,8 @@
             ]
           }
         }
-      ]
+      ],
+      "category_id": "images-3d"
     },
     {
       "case_id": 40,
@@ -7427,7 +7453,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 41,
@@ -7456,7 +7483,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "music-creation"
     },
     {
       "case_id": 42,
@@ -7485,7 +7513,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 43,
@@ -7512,7 +7541,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "images-3d"
     },
     {
       "case_id": 44,
@@ -7541,7 +7571,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 45,
@@ -7570,7 +7601,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 46,
@@ -7599,7 +7631,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 47,
@@ -7634,7 +7667,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "images-3d"
     },
     {
       "case_id": 48,
@@ -7663,7 +7697,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 49,
@@ -7692,7 +7727,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 50,
@@ -7721,7 +7757,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "audio-video-analysis"
     },
     {
       "case_id": 51,
@@ -7750,7 +7787,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "music-creation"
     },
     {
       "case_id": 52,
@@ -7779,7 +7817,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 53,
@@ -7808,7 +7847,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "design-development"
     },
     {
       "case_id": 54,
@@ -7837,7 +7877,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 55,
@@ -7874,7 +7915,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 56,
@@ -7909,7 +7951,8 @@
           "text": "Prompt: “Transcribe this MP3 in LilyPond. `D:\\piano.mp3`” (Extra High effort)",
           "media": []
         }
-      ]
+      ],
+      "category_id": "audio-video-analysis"
     },
     {
       "case_id": 57,
@@ -7929,7 +7972,8 @@
           "text": "OpenAI's official guide to GPT-6.3 Astra is out. You can ask Astra to read it and update your prompts, rules and API calls for the new model.\n\nPersistent mode: Astra keeps working on one task, questions its own assumptions and uses each attempt to improve the next, without waiting for another prompt. In the Codex app, tap ∞ or type /persistent. In the API it gets up to 24h.\n\nNative audio and video: Astra can watch and listen to what it builds, like an animation or a screen recording, and refine it.\n\nPro mode and Ultrafast mode are gone, so old configs set to them need a change. The guide also says to try removing broad rules on formatting, coding style and frontend design, one at a time.\n\nIt's rolling out today (if /model doesn't show it, run codex update). Start with codex -c web_search=live and send this 👇\n\n\"Read https://developers.openai.com/api/docs/guides/latest-model and review my AGENTS.md, skills, prompts and OpenAI API calls against it. Flag:\n1. Broad formatting, coding style or frontend design rules the guide says to try removing.\n2. Configs still using Pro or Ultrafast mode.\n3. Rules that stop you midway for confirmation, or tasks with no way to verify the result.\n4. Audio transcription or frame extraction scripts your native audio and video could replace.\n\nFor each, quote my line and the guide's line, and give the smallest fix as a diff. List safety and permission changes separately. Show me first. Don't change anything yet.\"",
           "media": []
         }
-      ]
+      ],
+      "category_id": "design-development"
     },
     {
       "case_id": 58,
@@ -7958,7 +8002,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 59,
@@ -7987,7 +8032,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 60,
@@ -8016,7 +8062,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "music-creation"
     },
     {
       "case_id": 61,
@@ -8045,7 +8092,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "music-creation"
     },
     {
       "case_id": 62,
@@ -8074,7 +8122,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 63,
@@ -8103,7 +8152,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "design-development"
     },
     {
       "case_id": 64,
@@ -8132,7 +8182,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 65,
@@ -8161,7 +8212,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 66,
@@ -8190,7 +8242,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 67,
@@ -8219,7 +8272,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 68,
@@ -8248,7 +8302,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 69,
@@ -8277,7 +8332,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 70,
@@ -8306,7 +8362,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 71,
@@ -8335,7 +8392,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "games-simulation"
     },
     {
       "case_id": 72,
@@ -8364,7 +8422,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "games-simulation"
     },
     {
       "case_id": 73,
@@ -8393,7 +8452,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "games-simulation"
     },
     {
       "case_id": 74,
@@ -8422,7 +8482,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "images-3d"
     },
     {
       "case_id": 75,
@@ -8451,7 +8512,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 76,
@@ -8480,7 +8542,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "games-simulation"
     },
     {
       "case_id": 77,
@@ -8509,7 +8572,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category_id": "video-animation"
     },
     {
       "case_id": 78,
@@ -8649,7 +8713,8 @@
         "zh": "使用Blender，以照片级真实的质量，完整重建1860年被毁前的圆明园。尽可能搜集相关历史文献、建筑图纸、地图、绘画和学术复原资料，尊重史实，不能有任何的史实错误，精确还原当时的建筑、园林、水系、室内陈设及自然环境。最终目标制作一段1分半的4K电影级漫游视频，我希望最终效果仿佛真的有人带着现代电影摄影机穿越回了1860年的圆明园。开头有一个现状和往回穿越的那种电影和时间回溯感。\n\n极致追求建模、材质、光影和环境的真实感，彻底消除电子游戏感和廉价CG感。研究如何让场景更加真实，并付诸实践，重新渲染。启动多个独立的子Agent，将视频的不同片段交给它们，让它们判断画面是真实摄影还是计算机渲染，并解释原因。根据反馈不断修改、渲染、审查和迭代，直到子Agent已经很难区分这些画面与真实摄影。在通过子Agent的测试之前，不要主动结束任务，充分利用持续模式所提供的时间和计算资源。最终交付完整的Blender工程和渲染视频。",
         "en": "Use Blender to completely reconstruct the Old Summer Palace before its destruction in 1860, at photorealistic quality. Gather historical documents, architectural drawings, maps, paintings and scholarly reconstructions. Respect history, allow no historical errors, and accurately restore the architecture, gardens, waterways, interiors and natural environment. Deliver a 1.5-minute, 4K cinematic walkthrough that feels as though someone took a modern film camera back to the palace in 1860. Begin with its present condition and a cinematic journey back through time.\n\nPursue realism in modeling, materials, lighting and environment, eliminating a video-game look and cheap CG. Research how to make the scene more realistic, apply the findings and render again. Start multiple independent subagents, give them different video segments and ask whether each looks like real photography or computer rendering, with reasons. Keep modifying, rendering, reviewing and iterating until they find it difficult to distinguish from real photography. Do not end the task before passing their review; fully use the time and computing resources available in persistent mode. Deliver the complete Blender project and rendered video.",
         "fidelity": "verbatim"
-      }
+      },
+      "category_id": "images-3d"
     },
     {
       "case_id": 79,
@@ -8701,7 +8766,8 @@
         "en": "Using pure code—Three.js, GLSL and any other 3D web technologies you can think of—create an interactive 3D scene with growth animations from this image. Reproduce its composition, lighting, colors and atmosphere as closely as possible. Make it a real three-dimensional space that can be rotated and zoomed. Use every method you can think of to improve expressiveness, realism and fun. Freely add interactions that suit the scene, letting users discover changes while exploring. Minimize UI and text guidance. The result should be an aesthetically considered digital artwork that conveys emotion.",
         "fidelity": "verbatim"
       },
-      "interactive_demo_url": "https://guizang-isle.op7418.chatgpt.site"
+      "interactive_demo_url": "https://guizang-isle.op7418.chatgpt.site",
+      "category_id": "images-3d"
     },
     {
       "case_id": 80,
@@ -8748,7 +8814,8 @@
         "zh": "分析这段操作录屏（或通话录音）：\n1. 精确到秒标出异常发生的时间点（如画面闪烁、口播与画面不一致、或语音打断/语气突变）。\n2. 说明具体表现和根因；如果结合当前代码仓库，定位到对应组件或状态逻辑并给出最小修复方案，先让我确认再改代码。",
         "en": "Analyze this screen recording (or call recording):\n1. Mark the exact second of each anomaly, such as flicker, disagreement between narration and the screen, an interruption or a sudden change in tone.\n2. Explain what happens and the root cause. With the current repository, identify the component or state logic and propose a minimal fix. Ask me to confirm before changing code.",
         "fidelity": "published-reference-template"
-      }
+      },
+      "category_id": "audio-video-analysis"
     },
     {
       "case_id": 81,
@@ -8795,7 +8862,8 @@
         "zh": "这是一段带声音的实拍素材（input.mp4），我要做成带视觉标注和旁白的拆解短片。\n第一步（先输出文字方案给我确认，不要直接渲染）：\n1. 精确到 0.5 秒，列出最值得停顿讲解的 3~5 个关键时间节点，写清画面里发生了什么问题或亮点。\n2. 写出每段对应的简短中文旁白（15~25 字口语），以及画面上该加什么箭头、框选或慢放。\n\n等我确认时间轴后，再执行第二步：\n写一段 Python / ffmpeg（或 Remotion）脚本，把高光标注、字幕和配音合成进原片并导出。",
         "en": "This is recorded footage with sound (input.mp4). Make it an explainer with visual annotations and narration.\nStep 1: give me a written plan to approve; do not render yet.\n1. With 0.5-second precision, list 3–5 key moments worth pausing to explain. Describe the problem or highlight.\n2. Write short conversational Chinese narration of 15–25 characters for each, and specify arrows, boxes or slow motion.\n\nAfter I approve the timeline, do step 2: write a Python/ffmpeg (or Remotion) script to composite highlights, subtitles and voiceover into the footage and export it.",
         "fidelity": "published-reference-template"
-      }
+      },
+      "category_id": "audio-video-analysis"
     },
     {
       "case_id": 82,
@@ -8832,7 +8900,8 @@
         "zh": "用代码制作一段 8 秒的视频，画面上布满黑白噪点。视频播放时，能清楚地看到「眩晕瘫倒」几个大字，但只要按下暂停键，文字就会消失在噪点中。这段视频要发到微信上，届时会被压缩至 720p、每秒 30 帧、码率约 1.5 Mbps，压缩后也必须保留同样的视觉效果。你先按照这个规格自行压缩一遍，再逐帧检查，确保无论暂停在哪一帧，都看不出这几个字。",
         "en": "Make an 8-second coded video filled with black-and-white noise. While it plays, the large words “眩晕瘫倒” must be clearly visible; when paused, they must disappear into the noise. It will be shared on WeChat, compressed to 720p, 30fps and about 1.5Mbps. Preserve the effect after compression. First compress it to those specifications yourself, then inspect every frame so that the words cannot be seen in any paused frame.",
         "fidelity": "article-published-adaptation"
-      }
+      },
+      "category_id": "video-animation"
     },
     {
       "case_id": 83,
@@ -8869,7 +8938,8 @@
         "zh": "做一个网页，在页面中央放置一棵可以通过拖动来旋转的 3D 圣诞树。我输入一个链接后，只要点击一下圣诞树，它就会变成一个可以用手机扫描的二维码，扫码即可打开我输入的链接。整个效果只用 Three.js 实现，不使用任何现成的 3D 模型文件。做完后自行测试二维码，确保它真的能被扫描识别，并打开正确的链接。",
         "en": "Build a webpage with a draggable, rotatable 3D Christmas tree in the center. After I enter a link, clicking the tree must turn it into a QR code a phone can scan to open that link. Use only Three.js, with no prebuilt 3D model files. Test the QR code yourself to confirm that it scans and opens the correct link.",
         "fidelity": "article-published-adaptation"
-      }
+      },
+      "category_id": "design-development"
     },
     {
       "case_id": 84,
@@ -8969,7 +9039,8 @@
         "zh": "试着制作 TAB 谱。",
         "en": "Try making tablature.",
         "fidelity": "verbatim"
-      }
+      },
+      "category_id": "audio-video-analysis"
     },
     {
       "case_id": 85,
@@ -9080,7 +9151,8 @@
         "zh": "用干净利落的舞蹈，发挥 MMD 的最大表现力！！",
         "en": "Bring out MMD’s maximum performance with razor-sharp dancing!!",
         "fidelity": "verbatim"
-      }
+      },
+      "category_id": "video-animation"
     },
     {
       "case_id": 86,
@@ -9191,7 +9263,8 @@
         "zh": "帮我从面部表情、肢体语言、声音分析他是在说谎还是说真话，直接在视频上加上实时分析仪表",
         "en": "Analyze from his facial expressions, body language and voice whether he is lying or telling the truth, and add a real-time analysis dashboard directly to the video.",
         "fidelity": "verbatim"
-      }
+      },
+      "category_id": "audio-video-analysis"
     },
     {
       "case_id": 87,
@@ -9302,7 +9375,8 @@
         "zh": "创建一个可以在 twigl-dot-app 中运行、视觉效果有趣的着色器：它应当像一座无限延伸的新哥特式高塔城市，部分淹没在波涛汹涌的风暴海洋里。\n\n把它做得更好。",
         "en": "create a visually interesting shader that can run in twigl-dot-app make it like an infinite city of neo-gothic towers partially drowned in a stormy ocean with large waves\n\nmake it better",
         "fidelity": "verbatim"
-      }
+      },
+      "category_id": "images-3d"
     },
     {
       "case_id": 88,
@@ -9424,7 +9498,8 @@
         "zh": "用 Three.js 认真做一款你最有把握的游戏。放在单个 HTML 文件里。发挥你的全部能力。",
         "en": "Make one Three.js game you are most confident in, and do it properly. In a single HTML file. Use all your capabilities.",
         "fidelity": "verbatim"
-      }
+      },
+      "category_id": "games-simulation"
     },
     {
       "case_id": 89,
@@ -9535,7 +9610,8 @@
         "zh": "嘿 GPT-6.3 Astra，做蒲公英绒毛烟花吧！",
         "en": "Hey GPT-6.3 Astra, make dandelion-fluff fireworks!",
         "fidelity": "verbatim"
-      }
+      },
+      "category_id": "video-animation"
     },
     {
       "case_id": 90,
@@ -9646,7 +9722,8 @@
         "zh": "制作一段抽卡演出。",
         "en": "Make a gacha-pull animation.",
         "fidelity": "verbatim"
-      }
+      },
+      "category_id": "games-simulation"
     },
     {
       "case_id": 91,
@@ -9757,7 +9834,8 @@
         "zh": "给我做一款能让我在 X 上爆火的浏览器游戏。",
         "en": "make me a browser game i will go viral on X for",
         "fidelity": "verbatim"
-      }
+      },
+      "category_id": "games-simulation"
     },
     {
       "case_id": 92,
@@ -9868,7 +9946,8 @@
         "zh": "<LINK TO POST> 详细阅读这篇帖子，极其透彻地理解如何制作照片级真实的引擎，然后用它制作一个双曲的、五维的、DMT 风格的疯狂世界模拟。先从你选的一个小场景开始。",
         "en": "<LINK TO POST> read this in detail and understand extremely well how to make a photorealistic engine  then use it to make a hyperbolic 5d DMT-like crazy world sim start with a small scene u pick",
         "fidelity": "verbatim"
-      }
+      },
+      "category_id": "images-3d"
     },
     {
       "case_id": 93,
@@ -10267,28 +10346,127 @@
     }
   ],
   "project_name": "Awesome GPT-6.3 Astra Prompts",
-  "priority_case_ids": [
-    78,
-    79,
-    80,
-    81,
-    82,
-    83,
-    84,
-    85,
-    86,
-    87,
-    88,
-    89,
-    90,
-    91,
-    92,
-    93,
-    94,
-    95,
-    96,
-    97,
-    98,
-    99
+  "categories": [
+    {
+      "id": "video-animation",
+      "title_zh": "视频与代码动画",
+      "title_en": "Video and code animation",
+      "case_ids": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        9,
+        10,
+        19,
+        23,
+        25,
+        40,
+        42,
+        44,
+        45,
+        46,
+        48,
+        49,
+        52,
+        54,
+        55,
+        58,
+        59,
+        62,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        75,
+        77,
+        82,
+        85,
+        89
+      ]
+    },
+    {
+      "id": "images-3d",
+      "title_zh": "图像与三维",
+      "title_en": "Images and 3D",
+      "case_ids": [
+        4,
+        11,
+        24,
+        36,
+        37,
+        39,
+        43,
+        47,
+        74,
+        78,
+        79,
+        87,
+        92
+      ]
+    },
+    {
+      "id": "games-simulation",
+      "title_zh": "游戏与模拟",
+      "title_en": "Games and simulation",
+      "case_ids": [
+        12,
+        13,
+        14,
+        26,
+        71,
+        72,
+        73,
+        76,
+        88,
+        90,
+        91
+      ]
+    },
+    {
+      "id": "audio-video-analysis",
+      "title_zh": "音视频分析与教学",
+      "title_en": "Audio/video analysis and education",
+      "case_ids": [
+        16,
+        21,
+        22,
+        50,
+        56,
+        80,
+        81,
+        84,
+        86
+      ]
+    },
+    {
+      "id": "music-creation",
+      "title_zh": "音乐创作",
+      "title_en": "Music creation",
+      "case_ids": [
+        8,
+        17,
+        41,
+        51,
+        60,
+        61
+      ]
+    },
+    {
+      "id": "design-development",
+      "title_zh": "设计与开发",
+      "title_en": "Design and development",
+      "case_ids": [
+        15,
+        53,
+        57,
+        63,
+        83
+      ]
+    }
   ]
 }

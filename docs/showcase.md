@@ -52,7 +52,6 @@ These 20 records include undisclosed prompts, source-only templates and image-on
 
 **效果与素材：** [来源、成品链接与本地素材清单](media.md#media-93)。
 
-[返回目录](../README.md#prompt-toc)
 
 ---
 
@@ -76,7 +75,6 @@ These 20 records include undisclosed prompts, source-only templates and image-on
 
 **效果与素材：** [来源、成品链接与本地素材清单](media.md#media-94)。
 
-[返回目录](../README.md#prompt-toc)
 
 ---
 
@@ -100,7 +98,6 @@ These 20 records include undisclosed prompts, source-only templates and image-on
 
 **效果与素材：** [来源、成品链接与本地素材清单](media.md#media-95)。
 
-[返回目录](../README.md#prompt-toc)
 
 ---
 
@@ -124,7 +121,6 @@ These 20 records include undisclosed prompts, source-only templates and image-on
 
 **效果与素材：** [来源、成品链接与本地素材清单](media.md#media-96)。
 
-[返回目录](../README.md#prompt-toc)
 
 ---
 
@@ -148,7 +144,6 @@ These 20 records include undisclosed prompts, source-only templates and image-on
 
 **效果与素材：** [来源、成品链接与本地素材清单](media.md#media-97)。
 
-[返回目录](../README.md#prompt-toc)
 
 ---
 
@@ -170,7 +165,6 @@ These 20 records include undisclosed prompts, source-only templates and image-on
 
 **效果与素材：** [来源、成品链接与本地素材清单](media.md#media-98)。
 
-[返回目录](../README.md#prompt-toc)
 
 ---
 
@@ -192,7 +186,6 @@ These 20 records include undisclosed prompts, source-only templates and image-on
 
 **效果与素材：** [来源、成品链接与本地素材清单](media.md#media-99)。
 
-[返回目录](../README.md#prompt-toc)
 
 ---
 

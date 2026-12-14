@@ -1,6 +1,6 @@
 # 玩法速查 / Prompt playbook
 
-[本轮优先资源](resources.md) · [新增完整指令](../README.md#priority-community-prompts)
+[参考资源](resources.md) · [分类提示词](../README.md#prompt-toc)
 
 完整中英文提示词见 [README.md](../README.md)。下表是对公开案例的用法归纳；引用片段标注原文与译文。效果展示中的任务描述未作为作者提示词补写。
 
@@ -83,15 +83,15 @@ Work on this for 6h to get the best possible result you can achieve.
 
 ## 素材准备 / Preparing inputs
 
-查看每条的输入要求和 [媒体清单](media.md)。仓库内的缩略图是结果预览；演奏原片、对战录像和分层插画等输入需按条目说明准备。原作者未分享的文件会标为未保存。
+查看 [媒体清单](media.md) 中对应案例的输入要求。仓库内的缩略图是结果预览；演奏原片、对战录像和分层插画等输入需按条目说明准备。原作者未分享的文件会标为未保存。
 
 Check each case's input requirements and the [media inventory](media.md). Local thumbnails preview results. Prepare source performance footage, match recordings or layered illustrations as required; unavailable original input files remain explicitly marked.
 
-## 本轮新增 / New in this expansion
+## 更多玩法 / More approaches
 
-新增 39 条双语案例见 [README 新增区](../README.md#new-community-prompts)，涵盖音乐转谱、多模型应用开发、漫画、MV、3D 游戏与历史场景。
+完整案例按玩法整理在[分类目录](../README.md#prompt-toc)。
 
-See [39 new bilingual cases](../README.md#new-community-prompts) for music transcription, multi-model app development, comics, music videos, 3D games and reconstructed scenes.
+Browse all cases in the [category index](../README.md#prompt-toc).
 
 ### 代码动画质量追加句 / Animation-quality addendum
 
