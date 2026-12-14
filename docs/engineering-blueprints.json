@@ -1,0 +1,115 @@
+{
+  "checked_on": "2026-12-14",
+  "count": 9,
+  "attribution": "BeatAPI; original engineering blueprints CC BY 4.0; Chinese translations added by this compilation.",
+  "records": [
+    {
+      "slug": "blender-dolly",
+      "title": "穿过微缩拱廊的长镜头",
+      "handle": "@BeatAPI",
+      "source_url": "https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts/blob/main/prompts/blender-dolly.md",
+      "license": "CC-BY-4.0",
+      "has_measured_result": false,
+      "clock_budget": "4h",
+      "original": "Start from a factory Blender scene. Use bpy to build seven identical arches on a 2 m grid and a 35 mm camera on a Bezier path. Animate a 96-frame push at 24 fps. Keep the third arch centered within the middle third of the image. Render frames 1, 24, 48, 72 and 96 at 640×360, then make a contact sheet. Check clipping, camera roll and spacing one at a time. Save scene.blend, build.py and a CSV with frame, camera transform and defect. Stop after two passing grids or the deadline.",
+      "zh": "从 Blender 出厂默认场景开始。使用 bpy 在间距 2 米的网格上建造七个相同拱门，让 35 毫米摄影机沿贝塞尔路径运动。以 24fps 制作 96 帧向前推进的镜头。让第三个拱门保持在画面中间三分之一区域的中央。以 640×360 渲染第 1、24、48、72、96 帧，制作联系表。每次只检查穿模、相机滚转和间距中的一项。保存 scene.blend、build.py，以及包含帧号、相机变换和缺陷的 CSV。在连续两轮检查表通过或到达截止时间时停止。",
+      "prompt_sha256": "a1879d470d5736060e4f6577bc176f50e94a90ae24e44c26ed6518887d4d813d"
+    },
+    {
+      "slug": "blender-turntable",
+      "title": "给拉丝金属转台布光",
+      "handle": "@BeatAPI",
+      "source_url": "https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts/blob/main/prompts/blender-turntable.md",
+      "license": "CC-BY-4.0",
+      "has_measured_result": false,
+      "clock_budget": "4h",
+      "original": "With Blender and bpy, bevel a cylinder, assign a brushed-metal material and arrange three area lights. Keyframe a 360-degree turn in 120 frames with linear interpolation. Fix exposure and render twelve equally spaced views. Inspect highlight continuity and the silhouette against a gray card. Adjust only the light size per pass. Deliver the .blend, twelve frames, render settings and a log of accepted and reverted changes. Stop when the seam matches the opening orientation within one degree.",
+      "zh": "使用 Blender 和 bpy，为圆柱体倒角，赋予拉丝金属材质，布置三盏区域灯。用线性插值在 120 帧中旋转 360 度。固定曝光，渲染十二个等间隔视角。以灰卡为参照检查高光连续性和轮廓。每轮只调整灯光尺寸。交付 .blend 文件、十二帧图像、渲染设置，以及接受和撤销修改的日志。旋转接缝与起始朝向的差异小于一度时停止。",
+      "prompt_sha256": "ff2a572fbce3427b0b0f66f0b06d4d72eb2cc561444f98bba1577fb505dc1083"
+    },
+    {
+      "slug": "threejs-rail",
+      "title": "校准 Three.js 轨道镜头",
+      "handle": "@BeatAPI",
+      "source_url": "https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts/blob/main/prompts/threejs-rail.md",
+      "license": "CC-BY-4.0",
+      "has_measured_result": false,
+      "clock_budget": "6h",
+      "original": "Use a locally installed Three.js project, a fixed camera FOV and a seeded row of pillars. Move the camera along a CatmullRomCurve3 at constant arc-length increments. Capture 180 transforms at 30 fps and screenshots at the start, midpoint and end. Compare successive travel distances against the median, then correct nonuniform sampling. Resume from a saved checkpoint after every pass. Deliver the runnable scene, transform CSV and before/after maximum deviation. Target less than 2% variation and stop at the deadline.",
+      "zh": "使用本地已安装的 Three.js 项目、固定摄影机视场角和由固定种子生成的一排柱子。让摄影机以等弧长步长沿 CatmullRomCurve3 移动。以 30fps 记录 180 个变换，在起点、中点和终点截图。将相邻行程距离与中位数比较，修正不均匀采样。每轮从已保存检查点继续。交付可运行场景、变换 CSV，以及修正前后的最大偏差。目标是变化小于 2%，到截止时间停止。",
+      "prompt_sha256": "4f9e7dc0ee451a94b9e0f2fca9491e5781b386ab2e42771cf2d5dbc6b25eff2d"
+    },
+    {
+      "slug": "clock-quadrature",
+      "title": "按时间预算比较数值积分",
+      "handle": "@BeatAPI",
+      "source_url": "https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts/blob/main/prompts/clock-quadrature.md",
+      "license": "CC-BY-4.0",
+      "has_measured_result": false,
+      "clock_budget": "4h",
+      "original": "Given an empty Python project, integrate x^4 on [0,1] with midpoint and Simpson rules at four doubled mesh sizes. Use 1/5 as the independent reference. Record error and observed convergence order for each size in results.csv. Write a Clock checkpoint with elapsed minutes, remaining allowance and next experiment after each sweep. Add a failing odd-grid test for Simpson. Stop when convergence and test criteria pass, or after four hours. Include failed trials in the report.",
+      "zh": "从空 Python 项目开始，在 [0,1] 上分别用中点法和辛普森法积分 x^4，使用四组依次加倍的网格规模。以 1/5 为独立参考值。在 results.csv 中记录每种规模的误差和观测收敛阶。每轮扫描后写入 Clock 检查点，包含已用分钟数、剩余额度和下一个实验。为辛普森法增加一条应当失败的奇数网格测试。收敛和测试标准通过或满四小时时停止，报告中保留失败试验。",
+      "prompt_sha256": "317e0d872c6f5b2f21de15df4044e9dabe964d00eaf597ba04bc5a01ae01140e"
+    },
+    {
+      "slug": "clock-matrix",
+      "title": "断点续做 CPU 矩阵核实验",
+      "handle": "@BeatAPI",
+      "source_url": "https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts/blob/main/prompts/clock-matrix.md",
+      "license": "CC-BY-4.0",
+      "has_measured_result": false,
+      "clock_budget": "24h",
+      "original": "Start with a seeded 128×128 FP32 matrix pair and a scalar CPU reference. Compare blocked multiplication at tile sizes 8, 16 and 32. Save compiler flags, dimensions and CPU model. For each pass measure a warm-up and five repeats, keep the median, and reject candidates whose max absolute error exceeds 1e-3. Persist a JSON checkpoint before changing tiles. Resume from the last completed trial. Limit wall time to 24 hours and return the fastest passing trial with raw timings.",
+      "zh": "从固定随机种子的两组 128×128 FP32 矩阵和标量 CPU 参考实现开始。比较分块尺寸为 8、16、32 的矩阵乘法。保存编译参数、矩阵维度和 CPU 型号。每轮先预热，再重复测量五次，取中位数；最大绝对误差超过 1e-3 的候选不接受。切换分块尺寸前保存 JSON 检查点。从最后完成的试验继续。实际总耗时限制为 24 小时，返回最快且通过校验的试验及原始计时。",
+      "prompt_sha256": "fbe419a193d4f389e8e6d1ad74026d9b1bfbeee3d9d105de801fd5410518dcf8"
+    },
+    {
+      "slug": "av-clap",
+      "title": "测量击掌声与闪光的时间差",
+      "handle": "@BeatAPI",
+      "source_url": "https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts/blob/main/prompts/av-clap.md",
+      "license": "CC-BY-4.0",
+      "has_measured_result": false,
+      "clock_budget": "",
+      "original": "Supply a ten-second test clip you own with a flash and a clap near seconds 2, 5 and 8. Ask the model to inspect both native audio and video when the client accepts this input. For each pair return the visual frame timestamp, audio onset timestamp, signed offset and confidence. Use ffprobe to record time bases and compare estimates with manually marked events. Replay the largest disagreement once. Report uncertainty to one frame and retain the original file hash.",
+      "zh": "提供一段你拥有权利的十秒测试视频，在约第 2、5、8 秒出现闪光和击掌。当客户端接受这类输入时，让模型同时检查原生音频与视频。对每组事件返回视觉帧时间戳、声音起始时间戳、带正负号的时间差和置信度。用 ffprobe 记录时间基准，与人工标注事件比较。对偏差最大的一处回放一次。以一帧为粒度报告不确定性，并保留原始文件的哈希值。",
+      "prompt_sha256": "0429ca5d18cb84e78620fbed229c40fd84a42991d8c8347884026e9609baedd7"
+    },
+    {
+      "slug": "av-caption",
+      "title": "核对镜头切换与口播字幕",
+      "handle": "@BeatAPI",
+      "source_url": "https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts/blob/main/prompts/av-caption.md",
+      "license": "CC-BY-4.0",
+      "has_measured_result": false,
+      "clock_budget": "",
+      "original": "Provide a rights-cleared narrated clip with three cuts and a timestamped subtitle file. Inspect the native tracks, list shot boundaries and quote only the supplied subtitle cues. Replay two seconds around each boundary. Produce a CSV with shot, start, spoken cue, subtitle interval and overlap in milliseconds. Mark uncertain speech as unknown. Compare the CSV against a human annotation and report mismatches with their time base.",
+      "zh": "提供一段权利已确认、含三次镜头切换的旁白视频，以及带时间戳的字幕文件。检查原始音视频轨道，列出镜头边界，只引用所提供的字幕条目。回放每个边界前后各两秒。生成 CSV，包含镜头、起点、口播内容、字幕区间和毫秒级重叠量。不确定的语音标为 unknown。将 CSV 与人工标注比较，报告不匹配处及其时间基准。",
+      "prompt_sha256": "e9807e84b3dc69d842c426f559e1c4bfecd026eb9fc7f493369fd6c2ba0dcb4a"
+    },
+    {
+      "slug": "agent-schema",
+      "title": "跨三个服务平滑新增字段",
+      "handle": "@BeatAPI",
+      "source_url": "https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts/blob/main/prompts/agent-schema.md",
+      "license": "CC-BY-4.0",
+      "has_measured_result": false,
+      "clock_budget": "4h",
+      "original": "Use a local toy monorepo with an orders producer, a queue consumer and a web view. Add optional delivery_window while preserving reads of old JSON. Build fixtures for absent, null and populated values. Trace the value at every boundary and migrate the consumer before the producer. Run the three fixture cases through the whole flow, record output snapshots and test rollback by restoring the old producer. Deliver the diff, test commands and compatibility matrix.",
+      "zh": "使用本地演示 monorepo，包含订单生产者、队列消费者和网页视图。新增可选的 delivery_window，保持旧 JSON 可读。为字段缺失、null 和有值三种情况制作测试夹具。追踪该值经过每个边界的过程，先迁移消费者，再迁移生产者。让三种夹具通过整个流程，记录输出快照；恢复旧生产者以验证回滚。交付差异、测试命令和兼容性矩阵。",
+      "prompt_sha256": "97db49d82300c34c0a02dcd84864528a01585857c2b902c3aa85d22544327d48"
+    },
+    {
+      "slug": "agent-image-kernel",
+      "title": "用标量基线校验分块图像滤波",
+      "handle": "@BeatAPI",
+      "source_url": "https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts/blob/main/prompts/agent-image-kernel.md",
+      "license": "CC-BY-4.0",
+      "has_measured_result": false,
+      "clock_budget": "6h",
+      "original": "In a local image-processing project implement a 3×3 box blur with clamped borders. Generate a constant image, a corner impulse and a seeded random 37×53 image. Run the scalar implementation first and preserve the fixtures. Add a tiled CPU implementation and compare every pixel against the oracle. Verify edge handling separately, benchmark five warmed-up runs and log median latency. Stop on the first mismatch and save its coordinates plus a 3×3 neighborhood.",
+      "zh": "在本地图像处理项目中实现边界钳制的 3×3 方框模糊。生成常量图像、角点脉冲和固定随机种子的 37×53 图像。先运行标量实现，保留测试夹具。再增加分块 CPU 实现，将每个像素与参考实现比较。单独验证边缘处理，预热后基准测量五次，记录延迟中位数。第一次发现不匹配就停止，保存坐标及其 3×3 邻域。",
+      "prompt_sha256": "737ace2d1d1ad6115d73be0a97bcf0d50314d26ab97ba17e21f311a875fc24df"
+    }
+  ]
+}

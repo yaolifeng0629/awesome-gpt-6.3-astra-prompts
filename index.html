@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Awesome GPT-6.3 Astra：公开原文、双语提示词、效果与素材来源。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Awesome GPT-6.3 Astra Prompts" />
+  <meta property="og:description" content="Bilingual prompts, creator credits, previews and community workflows." />
+  <meta name="twitter:card" content="summary" />
+  <title>Awesome GPT-6.3 Astra Prompts · 提示词玩法大全</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #181c24;
+      --text: #eef1f6;
+      --muted: #9aa3b2;
+      --line: #2a3140;
+      --accent: #7aa2ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    header {
+      padding: 48px 24px 24px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    h1 { font-size: 28px; margin: 0 0 8px; letter-spacing: .02em; }
+    header p { color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+    header a { color: var(--accent); }
+    .grid {
+      max-width: 1100px;
+      margin: 0 auto 64px;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 16px;
+    }
+    article {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+    }
+    article img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      background: #111;
+      display: block;
+    }
+    .no-preview { min-height: 150px; display: grid; place-items: center; color: var(--muted); }
+    article .body { padding: 12px 14px 16px; }
+    article h2 { font-size: 14px; margin: 0 0 6px; line-height: 1.4; }
+    article .src { font-size: 12px; color: var(--muted); }
+    article a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Awesome GPT-6.3 Astra Prompts · 提示词玩法大全</h1>
+    <p>79 条公开提示词、20 条展示，共 99 个案例。新增优先，配图性质见条目。<a href="./docs/resources.md">优先资源</a> · <a href="./docs/community-catalog.md">459 条来源目录</a> · <a href="./README.md">中英文提示词</a> · <a href="./docs/media.md">素材清单</a></p>
+  </header>
+  <section class="grid" id="grid"></section>
+  <script>
+    const cases = [
+  [
+    78,
+    "圆明园：24小时历史重建与子Agent写实自检",
+    "@Khazix0918",
+    "78-khazix0918.jpg"
+  ],
+  [
+    79,
+    "纯代码中式梦核：参考图转交互三维网页",
+    "@op7418",
+    "79-op7418.jpg"
+  ],
+  [
+    80,
+    "原生音视频：录屏异常与通话质检参考模板",
+    "@suversal",
+    "80-suversal.jpg"
+  ],
+  [
+    81,
+    "实拍素材拆解：先确认时间轴，再生成标注解说片",
+    "@suversal",
+    "81-suversal.jpg"
+  ],
+  [
+    82,
+    "动态噪点藏字：暂停后文字消失",
+    "@AI信息Gap",
+    "82-ai--gap.webp"
+  ],
+  [
+    83,
+    "可交互圣诞树：点击变成可扫描二维码",
+    "@AI信息Gap",
+    "83-ai--gap.webp"
+  ],
+  [
+    84,
+    "一段演奏视频，一句话生成 TAB 谱",
+    "@TacKn79",
+    "84-tackn79.jpg"
+  ],
+  [
+    85,
+    "MikuMikuDance：让旧工具跳出新舞蹈",
+    "@kabumaru555",
+    "85-kabumaru555.jpg"
+  ],
+  [
+    86,
+    "访谈信号仪表：原作者“测谎”可视化提示词",
+    "@dotey",
+    "86-dotey.jpg"
+  ],
+  [
+    87,
+    "两段 Shader 指令：风暴海面中的无限哥特城市",
+    "@emollick",
+    "87-emollick.jpg"
+  ],
+  [
+    88,
+    "SKYRIFT：单 HTML 三维飞行计时游戏",
+    "@lucian__03",
+    "88-lucian__03.jpg"
+  ],
+  [
+    89,
+    "蒲公英绒毛烟花交互网页",
+    "@tkm_hmng8",
+    "89-tkm_hmng8.jpg"
+  ],
+  [
+    90,
+    "星灵召唤：一句话抽卡演出",
+    "@gigabit_million",
+    "90-gigabit_million.jpg"
+  ],
+  [
+    91,
+    "把国家变成台球桌：开放式浏览器游戏挑战",
+    "@yorkeccak",
+    "91-yorkeccak.jpg"
+  ],
+  [
+    92,
+    "先读渲染技术帖，再做五维超现实世界",
+    "@SIGKITTEN",
+    "92-sigkitten.jpg"
+  ],
+  [
+    93,
+    "SVG 科普动画：矢量插画与动效分镜",
+    "@op7418",
+    "93-op7418.jpg"
+  ],
+  [
+    94,
+    "CodePilot 官网：多 CLI 素材与视差滚动",
+    "@op7418",
+    "94-op7418.jpg"
+  ],
+  [
+    95,
+    "三维像素场景：三阶段提示词图版",
+    "@op7418",
+    "95-op7418.jpg"
+  ],
+  [
+    96,
+    "四人播客：分轨、声像、降噪与信号可视化",
+    "@op7418",
+    "96-op7418.jpg"
+  ],
+  [
+    97,
+    "音乐修音与声乐反馈工作流",
+    "@op7418",
+    "97-op7418.jpg"
+  ],
+  [
+    98,
+    "清明上河图：加入人物后的 24 小时版本",
+    "@Khazix0918",
+    "98-khazix0918.jpg"
+  ],
+  [
+    99,
+    "流浪地球太空电梯：150 秒持续迭代版",
+    "@Khazix0918",
+    "99-khazix0918.jpg"
+  ],
+  [
+    1,
+    "官方发布片初剪（依赖内部素材）",
+    "@OpenAI / @dkundel",
+    "01-openai-launch.jpg"
+  ],
+  [
+    2,
+    "原生看懂运动和声音",
+    "@OpenAI",
+    "02-openai-native-av.jpg"
+  ],
+  [
+    3,
+    "最 AI-slop 的视频",
+    "@MatthewBerman",
+    "03-matthewberman-slop.jpg"
+  ],
+  [
+    4,
+    "手绘笔顺延时",
+    "@nayuengin",
+    "04-nayuengin-anime-timelapse.jpg"
+  ],
+  [
+    5,
+    "两分钟能力炫耀片",
+    "@nayuengin",
+    "05-nayuengin-showcase.jpg"
+  ],
+  [
+    6,
+    "雨夜未来都市 MP4",
+    "@nayuengin",
+    "06-nayuengin-rain-city.jpg"
+  ],
+  [
+    7,
+    "单 HTML 夜海帆船",
+    "@nayuengin",
+    "07-nayuengin-sailboat.jpg"
+  ],
+  [
+    8,
+    "歌词 + SunoMCP + MV",
+    "@nayuengin",
+    "08-nayuengin-suno-mv.jpg"
+  ],
+  [
+    9,
+    "自研 GPU 渲染器开森林",
+    "@dkundel",
+    "09-dkundel-forest.jpg"
+  ],
+  [
+    10,
+    "200 只小熊软糖",
+    "@0xRhinoX",
+    "10-0xrhinox-gummy.jpg"
+  ],
+  [
+    11,
+    "无头 Blender 无人机穿越",
+    "@cfenghub",
+    "11-cfenghub-drone.jpg"
+  ],
+  [
+    12,
+    "Gran Turismo 式赛车",
+    "@skirano",
+    "12-skirano-linea-gt.jpg"
+  ],
+  [
+    13,
+    "暗黑 RPG Three.js",
+    "@TokenGremlin",
+    "13-tokengremlin-rpg.jpg"
+  ],
+  [
+    14,
+    "超写实 FPS + 预告片",
+    "@RezAIT00",
+    "14-rezait00-fps.jpg"
+  ],
+  [
+    15,
+    "5 套顶级 LP",
+    "@akira_papa_IT",
+    "15-akira-lp.jpg"
+  ],
+  [
+    16,
+    "F1 尾流 10 分钟讲解",
+    "@vel_vega_os",
+    "16-velvega-f1.jpg"
+  ],
+  [
+    17,
+    "LilyPond 巴赫风赋格",
+    "@aug5thmusic",
+    "17-aug5th-fugue.jpg"
+  ],
+  [
+    18,
+    "免疫细胞吞噬细菌",
+    "@UniverseIce",
+    "18-universeice-cell.jpg"
+  ],
+  [
+    19,
+    "Astra 向世界问好",
+    "@gabrielchua",
+    "19-gabrielchua-hello.jpg"
+  ],
+  [
+    20,
+    "梅西进球战术解说",
+    "@TheMoustafa_",
+    "20-moustafa-messi.jpg"
+  ],
+  [
+    21,
+    "Little Wing 指法课",
+    "@gakonst",
+    "21-gakonst-littlewing.jpg"
+  ],
+  [
+    22,
+    "街霸 6 体育解说",
+    "@gamemangaanime",
+    "22-gamemanga-sf6.jpg"
+  ],
+  [
+    23,
+    "一分钟宣传片",
+    "@goaimode",
+    "23-goaimode-promo.jpg"
+  ],
+  [
+    24,
+    "ドパガキ向 3D",
+    "@nalltama",
+    "24-nalltama-3d.jpg"
+  ],
+  [
+    25,
+    "把厉害劲拉满",
+    "@hajimetwi3",
+    "25-hajimetwi3-jellyfish.jpg"
+  ],
+  [
+    26,
+    "1:1 巴黎地铁",
+    "@Dimillian",
+    "26-dimillian-metro.jpg"
+  ],
+  [
+    27,
+    "重建伦敦水晶宫",
+    "@Dimillian",
+    "27-dimillian-crystal.jpg"
+  ],
+  [
+    28,
+    "火灾前的 Sutro Baths",
+    "@sharifshameem",
+    "28-sharif-sutro.jpg"
+  ],
+  [
+    29,
+    "Aftershock 可破坏城市",
+    "@mattshumer_",
+    "29-mattshumer-aftershock.jpg"
+  ],
+  [
+    30,
+    "暴风丧尸城",
+    "@TokenGremlin",
+    "30-tokengremlin-zombie.jpg"
+  ],
+  [
+    31,
+    "纯 C++ Federighi",
+    "@petergostev",
+    "31-petergostev-federighi.jpg"
+  ],
+  [
+    32,
+    "19 镜 C++ 短片",
+    "@studio_yebisu",
+    "32-yebisu-cpp-film.jpg"
+  ],
+  [
+    33,
+    "鹈鹕骑自行车 4K",
+    "@lanshu",
+    "33-lanshu-pelican.jpg"
+  ],
+  [
+    34,
+    "航拍重建 TikTok",
+    "@jxnlco",
+    "34-jxnlco-drone.jpg"
+  ],
+  [
+    35,
+    "三行 prompt 火车",
+    "@MatthewBerman",
+    "35-matthewberman-train.jpg"
+  ],
+  [
+    36,
+    "清明上河图世界",
+    "@Khazix0918",
+    "36-khazix-qingming.jpg"
+  ],
+  [
+    37,
+    "插画循环动画",
+    "@makeryinc",
+    "37-makeryinc-loop.jpg"
+  ],
+  [
+    38,
+    "机械手 6.3 vs 6.2",
+    "@AmirMushich",
+    "38-amirmushich-hand.jpg"
+  ],
+  [
+    39,
+    "Blender 太空电梯：从地面连续升入太空",
+    "@Khazix0918",
+    "39-khazix0918-2131543712190837060.jpg"
+  ],
+  [
+    40,
+    "最后一次说服机会：拍一支让怀疑者惊讶的视频",
+    "@maxifirtman",
+    "40-maxifirtman-2131574080411161073.jpg"
+  ],
+  [
+    41,
+    "《幻想即兴曲》物理建模钢琴卷帘视频",
+    "@nayuengin",
+    "41-nayuengin-2131537966090866692.jpg"
+  ],
+  [
+    42,
+    "一句话制作漫才喜剧视频",
+    "@nayuengin",
+    "42-nayuengin-2131514759396876799.jpg"
+  ],
+  [
+    43,
+    "不用生图模型绘制社媒四格漫画",
+    "@nayuengin",
+    "43-nayuengin-2131535355296043231.jpg"
+  ],
+  [
+    44,
+    "为 Multica 制作宣传视频",
+    "@jiayuan_jy",
+    "44-jiayuan_jy-2131481826615296081.jpg"
+  ],
+  [
+    45,
+    "冰美式咖啡竖屏代码广告",
+    "@shenfanlaogou",
+    "45-shenfanlaogou-2131550071242281022.jpg"
+  ],
+  [
+    46,
+    "30秒纯程序化 Astra 宣传片",
+    "@jun1228909",
+    "46-jun1228909-2131492617477411045.jpg"
+  ],
+  [
+    47,
+    "Blender 忠实复建圣米歇尔山",
+    "@jun1228909",
+    "47-jun1228909-2131532279201878417.jpg"
+  ],
+  [
+    48,
+    "带对白气泡的奇幻动作漫画视频",
+    "@ai_teikoku",
+    "48-ai_teikoku-2131555385811341375.jpg"
+  ],
+  [
+    49,
+    "为《LIFE with AI》制作新书介绍视频",
+    "@shields_pikes",
+    "49-shields_pikes-2131538199503880576.jpg"
+  ],
+  [
+    50,
+    "为自作 MV 叠加影像技法分析",
+    "@mikumiku_aloha",
+    "50-mikumiku_aloha-2131550295645884518.jpg"
+  ],
+  [
+    51,
+    "自主制作 Astra 主题曲与9:16 MV",
+    "@miyayu_jp",
+    "51-miyayu_jp-2131553896158122457.jpg"
+  ],
+  [
+    52,
+    "太空飞船遭遇流星的30秒代码短片",
+    "@leoncha48266927",
+    "52-leoncha48266927-2131562878901854382.jpg"
+  ],
+  [
+    53,
+    "哥特樱花风射击游戏UI与HUD任务书",
+    "@kureakurea01",
+    "53-kureakurea01-2131538314843000928.jpg"
+  ],
+  [
+    54,
+    "16:9代码自我介绍视频",
+    "@chankostin",
+    "54-chankostin-2131504654685208843.jpg"
+  ],
+  [
+    55,
+    "两支视频挑战：其中一支展示3D能力",
+    "@PAPS1299315",
+    "55-paps1299315-2131511342746271809.jpg"
+  ],
+  [
+    56,
+    "福雷钢琴录音转写为 LilyPond 乐谱",
+    "@aug5thmusic",
+    "56-aug5thmusic-2131504597432946922.jpg"
+  ],
+  [
+    57,
+    "按新版模型文档审查 Agent 指令与 API 配置",
+    "@Voxyz_ai",
+    null
+  ],
+  [
+    58,
+    "在 100KB 以内单 HTML 文件中挑战视觉效果",
+    "@gabrielchua",
+    "58-gabrielchua-2131581548998840666.jpg"
+  ],
+  [
+    59,
+    "从本机现有素材自由制作视频",
+    "@rvm0n_",
+    "59-rvm0n_-2131517376009298160.jpg"
+  ],
+  [
+    60,
+    "用 LilyPond 写一首肖邦风格钢琴玛祖卡",
+    "@aug5thmusic",
+    "60-aug5thmusic-2131526219766358397.jpg"
+  ],
+  [
+    61,
+    "用 LilyPond 编写 G 小调四声部巴赫风格众赞歌",
+    "@aug5thmusic",
+    "61-aug5thmusic-2131489733289414974.jpg"
+  ],
+  [
+    62,
+    "制作关于《超级马里奥64》的搞笑短片",
+    "@supermochi64",
+    "62-supermochi64-2131499999435600355.jpg"
+  ],
+  [
+    63,
+    "指挥四模型团队用 Expo 制作 iOS 应用",
+    "@mika_systems",
+    "63-mika_systems-2131505029903515655.jpg"
+  ],
+  [
+    64,
+    "为 Higgsfield 制作发布视频",
+    "@baran__robin",
+    "64-baran__robin-2131546810984603878.jpg"
+  ],
+  [
+    65,
+    "制作立即吸引观众的 60 秒竖屏视频",
+    "@gavinpurcell",
+    "65-gavinpurcell-2131559222446014765.jpg"
+  ],
+  [
+    66,
+    "追拍汉密尔顿赛车并切换线框视图",
+    "@kleytonsolinho",
+    "66-kleytonsolinho-2131510568762868194.jpg"
+  ],
+  [
+    67,
+    "制作恒星塌缩为黑洞的三分钟影片",
+    "@42_gravity",
+    "67-42_gravity-2131507813952389615.jpg"
+  ],
+  [
+    68,
+    "制作 Wallace and Gromit 风格圣诞搞笑短片",
+    "@mattbyrom",
+    "68-mattbyrom-2131512700437983522.jpg"
+  ],
+  [
+    69,
+    "环绕拍摄公路上的现代款汽车",
+    "@GuntherWrite",
+    "69-guntherwrite-2131526622432096632.jpg"
+  ],
+  [
+    70,
+    "读取代码仓库，用 Blender 与 ElevenLabs 制作发布视频",
+    "@bryann2k",
+    "70-bryann2k-2131529914180645098.jpg"
+  ],
+  [
+    71,
+    "在 Minecraft 建造巨大的闹鬼吸血鬼教堂",
+    "@jan_volad",
+    "71-jan_volad-2131540127071564158.jpg"
+  ],
+  [
+    72,
+    "夜间霓虹都市中的 3D 翼装飞行游戏",
+    "@axndy__",
+    "72-axndy__-2131549502469439868.jpg"
+  ],
+  [
+    73,
+    "可自由探索的写实迪拜漫游",
+    "@robinebers",
+    "73-robinebers-2131542467845726327.jpg"
+  ],
+  [
+    74,
+    "把参考对象变成会动的机械鸟",
+    "@gizakdag",
+    "74-gizakdag-2131522144416764387.jpg"
+  ],
+  [
+    75,
+    "不使用 ImageGen，用 3D 与动画带来惊喜",
+    "@kdnbmb",
+    "75-kdnbmb-2131493724316213388.jpg"
+  ],
+  [
+    76,
+    "海盗船之间互相炮击的游戏",
+    "@akakuma0219",
+    "76-akakuma0219-2131561938668945746.jpg"
+  ],
+  [
+    77,
+    "红色蒸汽火车穿过雪中高架桥驶向山间城堡",
+    "@0chob",
+    "77-0chob-2131510805732774155.jpg"
+  ]
+];
+    // 按原文公开状态分流：双语正文在 README，未公开完整提示词的案例保留在展示页。
+    const promptIds = new Set([1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 21, 22, 23, 24, 25, 26, 36, 37, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92]);
+    // 根据访问环境选择文档地址，线上画廊使用 GitHub 渲染的 Markdown。
+    const isLocalPreview = location.protocol === "file:" || ["localhost", "127.0.0.1", "[::1]", "0.0.0.0"].includes(location.hostname);
+    const documentBase = isLocalPreview ? "./" : "https://github.com/yaolifeng0629/awesome-gpt-6.3-astra-prompts/blob/main/";
+    document.querySelectorAll('header a[href^="./"][href$=".md"]').forEach(link => {
+      link.href = documentBase + link.getAttribute("href").slice(2);
+    });
+    const grid = document.getElementById("grid");
+    // 模板配图是文章封面，避免被当作独立实测成品。
+    const templateIds = new Set([80, 81]);
+    // 标题来自社区资料，插入 HTML 前转义；无预览图时保留明确的缺失提示。
+    const escapeHtml = value => String(value).replace(/[&<>"']/g, char => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[char]));
+    for (const [n, title, src, img] of cases) {
+      const el = document.createElement("article");
+      const hasPrompt = promptIds.has(n);
+      const target = documentBase + (hasPrompt ? "README.md" : "docs/showcase.md");
+      const label = templateIds.has(n) ? "参考模板 · 配图为文章封面" : hasPrompt ? "中英文提示词" : "效果或流程展示";
+      const preview = img ? `<img src="./images/${escapeHtml(img)}" alt="${escapeHtml(title)}" loading="lazy" />` : '<div class="no-preview">原帖未附预览图</div>';
+      el.innerHTML = `${preview}<div class="body"><h2>${n}. ${escapeHtml(title)}</h2><div class="src">来源：${escapeHtml(src)}<br /><a href="${target}#prompt-${n}">${label}</a></div></div>`;
+      grid.appendChild(el);
+    }
+  </script>
+</body>
+</html>

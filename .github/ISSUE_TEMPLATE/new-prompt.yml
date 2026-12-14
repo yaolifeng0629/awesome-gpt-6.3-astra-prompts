@@ -1,0 +1,42 @@
+name: 新增提示词 / New prompt
+description: 分享公开原文、预览及其来源 / Share a sourced public prompt
+title: "[Prompt] "
+body:
+  - type: input
+    id: source_url
+    attributes:
+      label: 原始来源 / Original source
+      description: 提供原帖、作者回复或原文链接。
+      placeholder: https://x.com/handle/status/...
+    validations:
+      required: true
+  - type: input
+    id: creator
+    attributes:
+      label: 作者 / Creator
+      placeholder: "@handle"
+    validations:
+      required: true
+  - type: textarea
+    id: original_prompt
+    attributes:
+      label: 完整原文 / Complete original prompt
+      description: 保留原始语言、数字和多轮顺序；译文另列。
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: 预览、输入与环境 / Media, inputs and environment
+      description: 区分结果预览和原始输入，注明所需工具及缺失素材。
+  - type: dropdown
+    id: verification
+    attributes:
+      label: 验证状态 / Verification
+      options:
+        - 作者展示，未自行复现 / Creator-reported
+        - 我已复现 / Reproduced by contributor
+        - 公开任务模板，未实测 / Unmeasured template
+    validations:
+      required: true

@@ -1,0 +1,29 @@
+# 系统文件、编辑器配置与运行缓存
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+node_modules/
+.python-version
+__pycache__/
+*.py[cod]
+*.log
+
+# 本地环境与凭据（示例配置可保留）
+.env
+.env.*
+!.env.example
+
+# 本地采集、校验与工作目录
+/_astra-raw/
+/.local/
+/tmp/
+/temp/
+
+# 内部整理记录，不属于公开使用文档
+/docs/community-expansion-*.md
+/docs/source-review-*.md
+
+# GitHub 基础信息配置草稿
+/repo-meta.json

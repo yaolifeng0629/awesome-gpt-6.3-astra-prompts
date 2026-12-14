@@ -1,0 +1,22 @@
+name: 资料更正 / Correction
+description: 报告来源、译文、素材归属或失效链接问题 / Report a content issue
+title: "[Correction] "
+body:
+  - type: input
+    id: location
+    attributes:
+      label: 案例编号或文件 / Case ID or file
+      placeholder: "Case 78 / README.md"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题与建议修改 / Problem and suggested correction
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 核对依据 / Evidence
+      description: 提供原作者链接、正确译文或可用的替代链接。
