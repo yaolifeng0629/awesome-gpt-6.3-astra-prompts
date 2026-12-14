@@ -5,6 +5,12 @@ A collection of publicly shared GPT-6.3 Astra prompts, result previews and sourc
 
 [English](README_en.md) · [中文](README.md) · [Contributing](CONTRIBUTING.md)
 
+## About the author
+
+Curated and maintained by **Immerse (姚利锋)**
+
+[Website](https://yaolifeng.com) · [X / Twitter: @Immerse_code](https://x.com/Immerse_code) · [Email](mailto:hi@yaolifeng.com)
+
 ## How to use this collection
 
 1. Choose a case by category and copy its English or Chinese prompt.

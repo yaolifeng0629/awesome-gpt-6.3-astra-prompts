@@ -5,6 +5,12 @@
 
 [English](README_en.md) · [中文](README.md) · [投稿](CONTRIBUTING.md)
 
+## 作者
+
+由 **姚利锋（Immerse）** 整理维护
+
+[个人官网](https://yaolifeng.com) · [X / Twitter：@Immerse_code](https://x.com/Immerse_code) · [邮箱](mailto:hi@yaolifeng.com)
+
 ## 使用方法
 
 1. 按分类选择案例，复制英文或中文提示词。
